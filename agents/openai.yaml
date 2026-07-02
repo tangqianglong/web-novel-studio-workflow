@@ -1,0 +1,4 @@
+interface:
+  display_name: "网络小说工作室流程"
+  short_description: "管理网文工作室的写作、质检、发布、数据复盘和成本。"
+  default_prompt: "Use $web-novel-studio-workflow to set up or operate a web-novel studio workflow from the workspace files."
